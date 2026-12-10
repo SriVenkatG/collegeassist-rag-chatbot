@@ -1,0 +1,31 @@
+id,category,question,answer,source
+FAQ-001,Library,What are the library hours?,The library opens from 9 AM to 6 PM Monday through Saturday.,Fictional CollegeAssist demonstration dataset
+FAQ-002,Library,How many books can students borrow?,Students may borrow four books for 14 days.,Fictional CollegeAssist demonstration dataset
+FAQ-003,Hostel,Are hostel rooms available?,Separate hostel accommodation is available for men and women.,Fictional CollegeAssist demonstration dataset
+FAQ-004,Hostel,What is the hostel fee?,The annual hostel fee is INR 60000.,Fictional CollegeAssist demonstration dataset
+FAQ-005,Admission,What is the admission eligibility?,Applicants need 60 percent in their qualifying examination.,Fictional CollegeAssist demonstration dataset
+FAQ-006,Admission,How do I apply?,Submit the online application and academic transcripts.,Fictional CollegeAssist demonstration dataset
+FAQ-007,Courses,What is the AI course code?,The introductory AI course code is CS301.,Fictional CollegeAssist demonstration dataset
+FAQ-008,Courses,What undergraduate programs are offered?,The college offers B.Tech in Computer Science and Electronics.,Fictional CollegeAssist demonstration dataset
+FAQ-009,Scholarships,What merit scholarship is offered?,Students with 90 percent or above receive a 25 percent tuition waiver.,Fictional CollegeAssist demonstration dataset
+FAQ-010,Placement,Does the college offer placement support?,The placement cell offers resume reviews and mock interviews.,Fictional CollegeAssist demonstration dataset
+FAQ-011,Transport,Is bus transport available?,Campus buses operate on designated city routes.,Fictional CollegeAssist demonstration dataset
+FAQ-012,Fees,What is the application fee?,The application fee is INR 500.,Fictional CollegeAssist demonstration dataset
+FAQ-013,Exams,How are exam results published?,Exam results are published in the student portal.,Fictional CollegeAssist demonstration dataset
+FAQ-014,Facilities,Is Wi-Fi available?,Wi-Fi is available in academic buildings and hostels.,Fictional CollegeAssist demonstration dataset
+FAQ-015,Support,Is counseling available?,Students can book confidential counseling appointments.,Fictional CollegeAssist demonstration dataset
+FAQ-016,Courses,What is the duration of B.Tech?,The B.Tech program lasts four years.,Fictional CollegeAssist demonstration dataset
+FAQ-017,Library,Can alumni access the library?,Alumni may visit the library with an alumni ID.,Fictional CollegeAssist demonstration dataset
+FAQ-018,Hostel,What is the hostel check-in time?,Hostel check-in begins at 10 AM on arrival day.,Fictional CollegeAssist demonstration dataset
+FAQ-019,Placement,Are internships supported?,The placement cell shares internship opportunities with students.,Fictional CollegeAssist demonstration dataset
+FAQ-020,Admission,What documents are needed?,Applicants must provide academic transcripts and an identity document.,Fictional CollegeAssist demonstration dataset
+FAQ-021,Facilities,Is there a sports center?,The campus has an indoor sports center and outdoor courts.,Fictional CollegeAssist demonstration dataset
+FAQ-022,Fees,Can tuition be paid in installments?,Tuition may be paid in two installments.,Fictional CollegeAssist demonstration dataset
+FAQ-023,Exams,How can students request revaluation?,Submit a revaluation request through the student portal.,Fictional CollegeAssist demonstration dataset
+FAQ-024,Support,How can students report technical issues?,Students can submit a ticket to the campus IT helpdesk.,Fictional CollegeAssist demonstration dataset
+FAQ-025,Transport,Where can students obtain bus passes?,Bus passes are issued at the transport office.,Fictional CollegeAssist demonstration dataset
+FAQ-026,Facilities,Is there a cafeteria?,The cafeteria serves meals on weekdays.,Fictional CollegeAssist demonstration dataset
+FAQ-027,Courses,What is the database course code?,The database course code is CS205.,Fictional CollegeAssist demonstration dataset
+FAQ-028,Library,Is digital access provided?,Students can access subscribed e-books through the library portal.,Fictional CollegeAssist demonstration dataset
+FAQ-029,Admission,When is orientation?,Orientation takes place before the first teaching week.,Fictional CollegeAssist demonstration dataset
+FAQ-030,Support,Is academic mentoring available?,Each student is assigned an academic mentor.,Fictional CollegeAssist demonstration dataset
